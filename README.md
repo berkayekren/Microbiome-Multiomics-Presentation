@@ -112,18 +112,3 @@ Links checked December 2026.
 | MGnify Genomes (incl. UHGG) | Genome catalogues | Limited | https://www.ebi.ac.uk/metagenomics |
 
 ---
-
-## Part II: Multi-omic integration
-
-| Tool | Approach | Docs | Code |
-|---|---|---|---|
-| HAllA | Block-wise all-against-all associations | | https://github.com/biobakery/halla |
-| vegan | Procrustes and Mantel tests | | https://github.com/vegandevs/vegan |
-| mixOmics | sPLS, DIABLO | https://bioconductor.org/packages/release/bioc/vignettes/mixOmics/inst/doc/vignette.html | https://github.com/mixOmicsTeam/mixOmics |
-| MOFA2 (R) | Unsupervised multi-omic factor analysis | https://biofam.github.io/MOFA2 | https://github.com/bioFAM/MOFA2 |
-| mofapy2 | MOFA+ model in Python (GPU option) | | https://github.com/bioFAM/mofapy2 |
-| MMvec | Microbe–metabolite co-occurrence | | https://github.com/biocore/mmvec |
-| MelonnPan | Predicting metabolites from metagenomes | | https://github.com/biobakery/melonnpan |
-| mia | Microbiome analysis in Bioconductor, incl. cross-layer associations | | https://github.com/microbiome/mia |
-| MultiAssayExperiment | Keep omics layers aligned to one sample table (R) | | https://github.com/waldronlab/MultiAssayExperiment |
-| muon / MuData | Multi-omics data container (Python) | | https://github.com/scverse/muon |

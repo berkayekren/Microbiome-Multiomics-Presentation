@@ -76,7 +76,6 @@ Links checked December 2026.
 |---|---|---|
 | decontam | Contaminant identification from blanks | https://github.com/benjjneb/decontam |
 | SCRuB | Contamination removal incl. well-to-well leakage | https://github.com/Shenhav-and-Korem-labs/SCRuB |
-| ComBat-seq | Batch correction for counts (now part of Bioconductor `sva`) | https://github.com/zhangyuqing/ComBat-seq |
 | MMUPHin | Batch correction and meta-analysis | https://github.com/biobakery/MMUPHin |
 | ConQuR | Batch correction for microbiome counts | https://github.com/wdl2459/ConQuR |
 
